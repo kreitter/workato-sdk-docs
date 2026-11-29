@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/guides/authentication/aws_auth.html
-> **Fetched**: 2026-11-28T02:09:58.581961
+> **Fetched**: 2026-11-29T02:10:47.536730
 
 ---
 

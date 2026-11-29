@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/guides/authentication/header-auth.html
-> **Fetched**: 2026-11-28T02:10:00.801133
+> **Fetched**: 2026-11-29T02:10:49.724982
 
 ---
 
