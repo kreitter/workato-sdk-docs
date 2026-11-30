@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/guides/data-formats/form-url-encoded.html
-> **Fetched**: 2026-11-29T02:11:21.097972
+> **Fetched**: 2026-11-30T02:12:04.212049
 
 ---
 
