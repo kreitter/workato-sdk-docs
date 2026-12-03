@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/guides/building-triggers/dynamic-webhook.html
-> **Fetched**: 2026-12-02T02:14:19.313886
+> **Fetched**: 2026-12-03T02:15:47.342357
 
 ---
 
