@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/guides/advanced-connector-guide/connector-building-building-actions.html
-> **Fetched**: 2026-12-03T02:15:11.084463
+> **Fetched**: 2026-12-04T02:11:42.929171
 
 ---
 

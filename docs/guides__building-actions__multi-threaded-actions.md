@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/guides/building-actions/multi-threaded-actions.html
-> **Fetched**: 2026-12-03T02:15:37.137013
+> **Fetched**: 2026-12-04T02:12:07.612211
 
 ---
 
