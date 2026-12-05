@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/guides/authentication/oauth/auth-code-pkce.html
-> **Fetched**: 2026-12-04T02:11:56.862103
+> **Fetched**: 2026-12-05T02:10:00.665317
 
 ---
 

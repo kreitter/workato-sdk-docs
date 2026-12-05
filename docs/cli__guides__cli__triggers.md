@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/cli/guides/cli/triggers.html
-> **Fetched**: 2026-12-04T02:11:27.831444
+> **Fetched**: 2026-12-05T02:09:30.882496
 
 ---
 
