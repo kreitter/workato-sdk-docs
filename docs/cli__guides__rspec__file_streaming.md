@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/cli/guides/rspec/file_streaming.html
-> **Fetched**: 2026-12-05T02:09:36.467208
+> **Fetched**: 2026-12-06T02:09:57.457743
 
 ---
 

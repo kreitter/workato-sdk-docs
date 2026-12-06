@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/guides/advanced-connector-guide/connector-building-building-triggers.html
-> **Fetched**: 2026-12-05T02:09:47.447966
+> **Fetched**: 2026-12-06T02:10:08.549483
 
 ---
 

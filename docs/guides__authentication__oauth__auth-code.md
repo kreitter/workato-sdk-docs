@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/guides/authentication/oauth/auth-code.html
-> **Fetched**: 2026-12-05T02:10:01.793528
+> **Fetched**: 2026-12-06T02:10:22.844563
 
 ---
 

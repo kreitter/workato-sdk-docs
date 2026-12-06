@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/cli/reference/cli-project-directory-reference.html
-> **Fetched**: 2026-12-05T02:09:43.033310
+> **Fetched**: 2026-12-06T02:10:04.090380
 
 ---
 
