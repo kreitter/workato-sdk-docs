@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/guides/authentication/multi_auth.html
-> **Fetched**: 2026-12-06T02:10:20.627352
+> **Fetched**: 2026-12-07T02:11:03.858201
 
 ---
 

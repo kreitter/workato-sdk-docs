@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/guides/authentication.html
-> **Fetched**: 2026-12-06T02:10:14.071180
+> **Fetched**: 2026-12-07T02:10:57.273063
 
 ---
 

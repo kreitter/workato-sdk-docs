@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/guides/authentication/oauth/client-credentials.html
-> **Fetched**: 2026-12-06T02:10:23.947403
+> **Fetched**: 2026-12-07T02:11:07.148032
 
 ---
 
