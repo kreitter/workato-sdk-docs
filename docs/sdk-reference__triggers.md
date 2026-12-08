@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/sdk-reference/triggers.html
-> **Fetched**: 2026-12-07T02:12:03.906250
+> **Fetched**: 2026-12-08T02:11:26.298402
 
 ---
 
@@ -754,10 +754,19 @@ Attribute| Description
 Key| `webhook_unsubscribe`  
 Type| lambda function  
 Required| True if trigger is a dynamic webhook trigger. False otherwise. Should not be used when `webhook_key` is defined.  
-Description| This lambda function is used by dynamic webhook triggers to programmatically teardown webhooks subscriptions. This function is invoked when a user stops the recipe using the trigger with this defined. See our [Dynamic webhook guide for more details.](</en/developing-connectors/sdk/guides/building-triggers/dynamic-webhook>)  
+Description| This lambda function is used by dynamic webhook triggers to remove the subscription created by `webhook_subscribe`. It's invoked when the recipe stops. It's also invoked when a recipe starts, to clean up a subscription left over from a previous run, and when a recipe fails to start after `webhook_subscribe` has already run. See our [Dynamic webhook guide for more details.](</en/developing-connectors/sdk/guides/building-triggers/dynamic-webhook>)  
 Possible Arguments| `webhook_subscribe_output` \- Hash representing the output of the `webhook_subscribe` lambda function.   
 `connection` \- Hash representing user given inputs defined in `connection`.  
 Expected Output| No output necessary.  
+
+Unsubscribe failures and retries
+
+The first call runs as part of stopping the recipe, so a slow request makes the stop slower. If the call fails, the recipe still stops and stops receiving events.
+
+Workato retries failed calls in the background 5, 10, 20, 40, 80, and 160 minutes after each failure, up to 6 retries. Retries stop early if the next one would happen after the subscription expires, or if the recipe is deleted.
+
+  * Retried: 5xx responses, 408, 429, timeouts, and network errors.
+  * Not retried: other 4xx responses, authentication errors, errors raised with `error()`, and errors in connector code.
 
 * * *
 

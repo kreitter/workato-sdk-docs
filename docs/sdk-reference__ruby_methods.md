@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/sdk-reference/ruby_methods.html
-> **Fetched**: 2026-12-07T02:11:59.518374
+> **Fetched**: 2026-12-08T02:11:21.598715
 
 ---
 
