@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/guides/building-triggers/poll.html
-> **Fetched**: 2026-12-08T02:10:48.387700
+> **Fetched**: 2026-12-09T02:10:49.183364
 
 ---
 
