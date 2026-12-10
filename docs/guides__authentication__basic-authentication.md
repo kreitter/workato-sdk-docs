@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/guides/authentication/basic-authentication.html
-> **Fetched**: 2026-12-09T02:10:21.559055
+> **Fetched**: 2026-12-10T02:12:58.800812
 
 ---
 
