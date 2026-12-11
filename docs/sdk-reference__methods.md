@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/sdk-reference/methods.html
-> **Fetched**: 2026-12-10T02:13:58.640977
+> **Fetched**: 2026-12-11T02:13:18.626861
 
 ---
 
