@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/guides/data-formats/json-format.html
-> **Fetched**: 2026-12-12T02:12:03.028941
+> **Fetched**: 2026-12-13T02:13:09.446927
 
 ---
 

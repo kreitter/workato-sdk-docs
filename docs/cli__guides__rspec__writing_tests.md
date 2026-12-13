@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/cli/guides/rspec/writing_tests.html
-> **Fetched**: 2026-12-12T02:11:09.087958
+> **Fetched**: 2026-12-13T02:12:17.535780
 
 ---
 

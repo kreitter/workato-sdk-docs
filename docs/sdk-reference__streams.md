@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/sdk-reference/streams.html
-> **Fetched**: 2026-12-12T02:12:31.456001
+> **Fetched**: 2026-12-13T02:13:37.313816
 
 ---
 
