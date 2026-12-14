@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/cli/reference/cli-commands.html
-> **Fetched**: 2026-12-13T02:12:20.769550
+> **Fetched**: 2026-12-14T02:12:19.947316
 
 ---
 
