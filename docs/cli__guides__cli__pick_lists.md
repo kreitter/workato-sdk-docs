@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/cli/guides/cli/pick_lists.html
-> **Fetched**: 2026-12-14T02:12:06.445921
+> **Fetched**: 2026-12-15T02:11:58.871741
 
 ---
 
