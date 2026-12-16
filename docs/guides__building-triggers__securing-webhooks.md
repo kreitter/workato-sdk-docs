@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/guides/building-triggers/securing-webhooks.html
-> **Fetched**: 2026-12-15T02:12:54.529158
+> **Fetched**: 2026-12-16T02:09:12.585500
 
 ---
 

@@ -2,458 +2,458 @@
   "files": {
     "cli.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/cli.html",
-      "hash": "54fe7a879c0e2ed2646d0af1d9a682ba70c7864cfc8c4675c5c5fa1ded0b7576",
-      "last_updated": "2026-12-15T02:11:53.356393"
+      "hash": "44dbc9c4a81858392aba1cca923a8766a346b85a850a14b081ecdadc365fd569",
+      "last_updated": "2026-12-16T02:08:11.615272"
     },
     "cli__guides__cli__actions.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/cli/guides/cli/actions.html",
-      "hash": "5d4442e13ac4ca1003a49a276444b58ab65581b8251314c57ad9dbc83c16da1a",
-      "last_updated": "2026-12-15T02:11:54.516339"
+      "hash": "33e75c197b37e40e39915c06da1a468373863bc1b55f451f5e7174572dc6727a",
+      "last_updated": "2026-12-16T02:08:12.730718"
     },
     "cli__guides__cli__download-streaming-actions.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/cli/guides/cli/download-streaming-actions.html",
-      "hash": "2aeb4e62f76db6b371c6007f326a42d3536d55947871e81a044b5c872a76ef91",
-      "last_updated": "2026-12-15T02:11:55.597981"
+      "hash": "d73fda82da1dd80338c129f99c227d3ee29fd93af233e0ddee294767dab12178",
+      "last_updated": "2026-12-16T02:08:13.809367"
     },
     "cli__guides__cli__methods.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/cli/guides/cli/methods.html",
-      "hash": "c2f7bc1ab1fd840cae7281a3155f6ba3da045bb8002f85ea4d305d79d283647e",
-      "last_updated": "2026-12-15T02:11:56.701296"
+      "hash": "03216481026e6869fde6d7101eb770261a7d4bfefad6028e955760687f007afb",
+      "last_updated": "2026-12-16T02:08:14.902686"
     },
     "cli__guides__cli__multistep-actions.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/cli/guides/cli/multistep-actions.html",
-      "hash": "cf2396c71e0c2c89bcc1a9abfa800d95de9cfd4ad09f7efc0d2e133fb3de4381",
-      "last_updated": "2026-12-15T02:11:57.772918"
+      "hash": "12bfe741f7cfd5a48d356b00e6a84b7a48359f7f8b1de5b3e2e8bcff8b900a7d",
+      "last_updated": "2026-12-16T02:08:15.976836"
     },
     "cli__guides__cli__pick_lists.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/cli/guides/cli/pick_lists.html",
-      "hash": "b417f871d205f488f82d80f100fb8245b1b50d8bdb3c3771b98b7a58aff6b8d9",
-      "last_updated": "2026-12-15T02:11:58.872525"
+      "hash": "a75e483459f490e41c977a260748fb52b570483d9a7ee6ac2a8828520e7a044b",
+      "last_updated": "2026-12-16T02:08:17.061285"
     },
     "cli__guides__cli__test.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/cli/guides/cli/test.html",
-      "hash": "71dd64f74ca307a5f1d50cda95034dde062c4d05ad753f2c456652b616fdb86b",
-      "last_updated": "2026-12-15T02:12:00.030995"
+      "hash": "f3d4edb7dc0631a88b229ca1ebf7062f657951c16b0079d8fe3cdf77c76c2195",
+      "last_updated": "2026-12-16T02:08:18.215347"
     },
     "cli__guides__cli__triggers.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/cli/guides/cli/triggers.html",
-      "hash": "6db9227c2ade19480a871c85d209d7c60c2c92608bcb46f55da00d5a1ce8040e",
-      "last_updated": "2026-12-15T02:12:01.125750"
+      "hash": "1046d74cb38b5c31b8679a904ed24b44b3d495972f4712fccf81afe50102a2dc",
+      "last_updated": "2026-12-16T02:08:19.336742"
     },
     "cli__guides__cli__upload-streaming-actions.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/cli/guides/cli/upload-streaming-actions.html",
-      "hash": "0b982ff2bdbe6ffe5548d0124c87d09a2bd401ebf35aa0490b3eb2cfa63bb79f",
-      "last_updated": "2026-12-15T02:12:02.218337"
+      "hash": "9810edb3ec53f1a6706d8c8a91f3da64959469b1988396f8c5d7af65b7f05289",
+      "last_updated": "2026-12-16T02:08:20.422044"
     },
     "cli__guides__getting-started.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/cli/guides/getting-started.html",
-      "hash": "ad6bda67f5de424f77b14784dd30d05d0b71015978dfa47519375b6b5f8cfdb7",
-      "last_updated": "2026-12-15T02:12:03.300335"
+      "hash": "24b122e3eb7d961f8c571e29cfaa1d5d7e78c7f3bbc9cea415b0d68215d9b7ca",
+      "last_updated": "2026-12-16T02:08:21.504983"
     },
     "cli__guides__rspec__connector_spec.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/cli/guides/rspec/connector_spec.html",
-      "hash": "78f98a35074f1c8edce3878aa37bdd5251b941d2ce513557aca6c093df93961b",
-      "last_updated": "2026-12-15T02:12:04.400142"
+      "hash": "04baf9d94b12d0a0e7537b2e82894e062441fdb93cc71ab8a687c1a738b660c2",
+      "last_updated": "2026-12-16T02:08:22.588970"
     },
     "cli__guides__rspec__enable-ci-cd-on-github.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/cli/guides/rspec/enable-ci-cd-on-github.html",
-      "hash": "2a914c28c35e1c54afe05bb0a63d40a29917e4e8debc45618180e696e19d00d2",
-      "last_updated": "2026-12-15T02:12:05.482997"
+      "hash": "b5fdac44f21bc8bbee80cfa02ff548811f8d2dbd9a783abc8ddc40e73bec9c3d",
+      "last_updated": "2026-12-16T02:08:23.653904"
     },
     "cli__guides__rspec__file_streaming.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/cli/guides/rspec/file_streaming.html",
-      "hash": "40d886553768504f2bf3a9ad6dc89279119831a10c8896e013c3ed9bcfbfb02c",
-      "last_updated": "2026-12-15T02:12:06.586428"
+      "hash": "d31f63c21ae1b141696bba4d677fe1809ffce62e0ef68cea87ec4337bbc80670",
+      "last_updated": "2026-12-16T02:08:24.763269"
     },
     "cli__guides__rspec__vcr.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/cli/guides/rspec/vcr.html",
-      "hash": "08c013279cbc90aba5c7b752e49434c13a3e96a9db86cc80642f54a8b73d5a44",
-      "last_updated": "2026-12-15T02:12:07.654424"
+      "hash": "1a3f8b890303a4dd7403ded113d5f5a96dec4fad23d51521703e84631da068b4",
+      "last_updated": "2026-12-16T02:08:25.825611"
     },
     "cli__guides__rspec__writing_tests.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/cli/guides/rspec/writing_tests.html",
-      "hash": "e710ed2106d6c62b6295f4958fbdf9c237129a399d642246b74f519d188cedd5",
-      "last_updated": "2026-12-15T02:12:08.808047"
+      "hash": "c80e94a139de03bf03aa7bad2735ddfd1162ddc0a0f2629aa36a4ce9d671cb18",
+      "last_updated": "2026-12-16T02:08:26.922080"
     },
     "cli__guides__security-guidelines.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/cli/guides/security-guidelines.html",
-      "hash": "4abb82ea4c9bf3052953eb23f522d251235a88738ab7019980c9b05e90020073",
-      "last_updated": "2026-12-15T02:12:09.875773"
+      "hash": "f97f51572ee62438c04e6d1f671562a704f7da8c86c17caacc86a1b32c2d2ab4",
+      "last_updated": "2026-12-16T02:08:27.998606"
     },
     "cli__guides__troubleshooting.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/cli/guides/troubleshooting.html",
-      "hash": "b7a376488b1842c31111c49d29cd4b02a8865347e0c173093819b00e611b390d",
-      "last_updated": "2026-12-15T02:12:10.978681"
+      "hash": "5e7c75ca35addaf3e3b6fcd80b75f4700ed5f4cf09bb568f376e008082f03074",
+      "last_updated": "2026-12-16T02:08:29.062553"
     },
     "cli__reference__cli-commands.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/cli/reference/cli-commands.html",
-      "hash": "9a1b2804e913a472de0862d9c94745097397f16e37f9f1e426d860e60fe636ff",
-      "last_updated": "2026-12-15T02:12:12.089440"
+      "hash": "f0270ed5bf11802a6d942cdfced2185b70032903e2a694f1660005cb91d7d755",
+      "last_updated": "2026-12-16T02:08:30.151954"
     },
     "cli__reference__cli-project-directory-reference.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/cli/reference/cli-project-directory-reference.html",
-      "hash": "9b7f51dc55784b82d983dfd2b699455293f5f63989d8a7e68dad8ae8d79c3ba2",
-      "last_updated": "2026-12-15T02:12:13.274850"
+      "hash": "e628bc2e019701ec24bc2448c798b848657510802af67596c0d80ec8030dfd32",
+      "last_updated": "2026-12-16T02:08:31.246901"
     },
     "cli__reference__rspec-commands.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/cli/reference/rspec-commands.html",
-      "hash": "b8d760c4c19a7b05afdf6213a481ded52251bf89d859ecdb971906ac8702bfed",
-      "last_updated": "2026-12-15T02:12:14.413974"
+      "hash": "f171cba1b261afa7c82268ebf8b27d421aeeba0ecbad997893ab36f24da83065",
+      "last_updated": "2026-12-16T02:08:32.411927"
     },
     "guides.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/guides.html",
-      "hash": "a3f96966ab3f5deb7f93de2f341b66691d97638ad621965441c547fa86662c00",
-      "last_updated": "2026-12-15T02:12:15.503564"
+      "hash": "e525d9584a8f2de82b6a951ab3bfef3aad14b9461d223d2847107f2a651ed966",
+      "last_updated": "2026-12-16T02:08:33.465857"
     },
     "guides__advanced-connector-guide__connector-building-building-actions.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/guides/advanced-connector-guide/connector-building-building-actions.html",
-      "hash": "0320a26895d169728a2cf046d93f3ed9d54cc91706c244fab72e287b858878ec",
-      "last_updated": "2026-12-15T02:12:16.605328"
+      "hash": "4ff67ac4cb53d950931074fad7981f86785a66bcc2ea8d1c07a3ed09e9b385e2",
+      "last_updated": "2026-12-16T02:08:34.572284"
     },
     "guides__advanced-connector-guide__connector-building-building-triggers.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/guides/advanced-connector-guide/connector-building-building-triggers.html",
-      "hash": "05bac8550703fd97e2c58a3c2d85aafc39057073c765c3a90cad1a054fc5e8af",
-      "last_updated": "2026-12-15T02:12:17.688140"
+      "hash": "7a50a5164777c7cfdea1d0219155418d0354c1391deec2493dabe50dd6f1d991",
+      "last_updated": "2026-12-16T02:08:35.666640"
     },
     "guides__advanced-connector-guide__connector-building-code-patterns.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/guides/advanced-connector-guide/connector-building-code-patterns.html",
-      "hash": "3d8e9bcb14e55caea8e71d840dcbaaf6cf6adbe659d785ff0b9e305adb73c1d6",
-      "last_updated": "2026-12-15T02:12:18.771960"
+      "hash": "92c6b7936c2930c1baebc4e6938c7cc37970ceea2afccd4b76df2ed8bab7ac5c",
+      "last_updated": "2026-12-16T02:08:36.768703"
     },
     "guides__advanced-connector-guide__connector-building-defining-schema.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/guides/advanced-connector-guide/connector-building-defining-schema.html",
-      "hash": "3bab9792e3abebd237168b04c3d4745efd2927ef16ce4aa95a496cdfc7aef01e",
-      "last_updated": "2026-12-15T02:12:19.873289"
+      "hash": "55e16dd3143041831bee04ccf25756de2f4dcaef992e448e013c911f6cf7d23c",
+      "last_updated": "2026-12-16T02:08:37.883377"
     },
     "guides__advanced-connector-guide__connector-planning.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/guides/advanced-connector-guide/connector-planning.html",
-      "hash": "60add594862801ed1a843a5c3ee1fc3c16f34725b25f2097905d6395383a431b",
-      "last_updated": "2026-12-15T02:12:20.956660"
+      "hash": "de61d31ce8cafa2cd60644ccfe0d04889024f033a1161455299578a57b52449b",
+      "last_updated": "2026-12-16T02:08:38.948774"
     },
     "guides__advanced-connector-guide__introduction.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/guides/advanced-connector-guide/introduction.html",
-      "hash": "a5f649dd2ae3a969cc77793c63497f0a0f299be68e0ae7412307c943a2a7dda8",
-      "last_updated": "2026-12-15T02:12:22.023029"
+      "hash": "921ca1ff6c306a920949d5bc18defa5f249d60dbbd68a3cf79cc5bd9f4b70ef4",
+      "last_updated": "2026-12-16T02:08:40.004041"
     },
     "guides__authentication.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/guides/authentication.html",
-      "hash": "c2781819ce55201d02042a27c33275c2dd4bf9a3885081dc2f5f30495328cc4e",
-      "last_updated": "2026-12-15T02:12:23.082001"
+      "hash": "ec3af5cbd75130a3ee2aa3fafe489dc07d1a03d352f3a3917dea0bb04c151f65",
+      "last_updated": "2026-12-16T02:08:41.052720"
     },
     "guides__authentication__api-key.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/guides/authentication/api-key.html",
-      "hash": "001c2c8bf836b6b920778a6434f4b137affde4591e4abc196b7d529885a25e77",
-      "last_updated": "2026-12-15T02:12:24.154147"
+      "hash": "97837325667f2cf7025d09a1d4b2a923cad5c48202030a72bd1f3b6fb44f5ec9",
+      "last_updated": "2026-12-16T02:08:42.133546"
     },
     "guides__authentication__aws_auth.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/guides/authentication/aws_auth.html",
-      "hash": "4fffd6687790e37db1db2ac92dabf37e9480b7f7be177e8496da8ce58c679086",
-      "last_updated": "2026-12-15T02:12:25.252912"
+      "hash": "4c9c55a29621471550db9f24e37b182da4333f50bd033cc4100c8cd0c427d31e",
+      "last_updated": "2026-12-16T02:08:43.224186"
     },
     "guides__authentication__basic-authentication.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/guides/authentication/basic-authentication.html",
-      "hash": "c4c1ff19fdcf46a5335cf49aa12e55c1e677a7216c012637dace0a75d849b1b0",
-      "last_updated": "2026-12-15T02:12:26.331610"
+      "hash": "6f59c8dca7446583c83b5dff8000b568bbec3f0b22469eda426f6591674a56e2",
+      "last_updated": "2026-12-16T02:08:44.296157"
     },
     "guides__authentication__header-auth.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/guides/authentication/header-auth.html",
-      "hash": "1846ae40f40b1845e56ac80a02660f3331def6d7eb0f49adde4b72a3b379cd43",
-      "last_updated": "2026-12-15T02:12:27.395893"
+      "hash": "617a858faca685c8aa2674d99a78e15ec76e4e4edf2cee082728c9ab622cac9e",
+      "last_updated": "2026-12-16T02:08:45.361865"
     },
     "guides__authentication__jwt.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/guides/authentication/jwt.html",
-      "hash": "c552e2949bde81503d30b70be155b4298fdf786cb52e419b52ac6cad12d031d4",
-      "last_updated": "2026-12-15T02:12:28.493734"
+      "hash": "36e5c8cebfcd93fb6fd3c09c118903b5d445fea1893c32c988f4cf336ce32862",
+      "last_updated": "2026-12-16T02:08:46.460787"
     },
     "guides__authentication__multi_auth.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/guides/authentication/multi_auth.html",
-      "hash": "681a0e779f68efb7a30d5843f4965de6c9b48971f32db85bc661b108621ce576",
-      "last_updated": "2026-12-15T02:12:29.605557"
+      "hash": "fb674b5053f8228c7db14d63d18565e27834bb942adec75c10eedb2a1ceb9c1d",
+      "last_updated": "2026-12-16T02:08:47.551553"
     },
     "guides__authentication__oauth__auth-code-pkce.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/guides/authentication/oauth/auth-code-pkce.html",
-      "hash": "6672aaadb5c072ca9728b2fd05d86208b98c177134eb384f4b8226ed77cf98ab",
-      "last_updated": "2026-12-15T02:12:30.722557"
+      "hash": "c2ad94f346bde2bab662f6e5622a83e20cfae1f7a62eefb800193818fab78a73",
+      "last_updated": "2026-12-16T02:08:48.675662"
     },
     "guides__authentication__oauth__auth-code.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/guides/authentication/oauth/auth-code.html",
-      "hash": "ff622b9a394f1a11321889548a3661fe85c1b50ffd4f13201f55adfe4c847e21",
-      "last_updated": "2026-12-15T02:12:31.827418"
+      "hash": "b2f846f813fa88b920e1e494d01a72b82566cbca21dc71b74c4e4a475deddad6",
+      "last_updated": "2026-12-16T02:08:49.793235"
     },
     "guides__authentication__oauth__client-credentials.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/guides/authentication/oauth/client-credentials.html",
-      "hash": "54a15d1dd3d7e7de115fffb836ed2fc7147a923ac087c341d9fe3f7964a03fae",
-      "last_updated": "2026-12-15T02:12:32.919287"
+      "hash": "201eb04abd81df1ad8ad94417a3eeedf9ba38f9013ffb6469320e1874d9ba707",
+      "last_updated": "2026-12-16T02:08:50.889070"
     },
     "guides__authentication__oauth__ropc.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/guides/authentication/oauth/ropc.html",
-      "hash": "14118f79dbc67afd301feeb42c99c3047b82a2f37ed598bff227940bb24c621a",
-      "last_updated": "2026-12-15T02:12:34.003135"
+      "hash": "e54721b2b876d0cdc7cfd4ad9dc62181082916e9a886c4c16987fe85c0869a14",
+      "last_updated": "2026-12-16T02:08:51.986062"
     },
     "guides__authentication__on-prem.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/guides/authentication/on-prem.html",
-      "hash": "2a9261587977509284446b078c117f301dce7a66645f1fbc0d84ff0ab9401fd1",
-      "last_updated": "2026-12-15T02:12:35.069904"
+      "hash": "526ba49ea62d1bde95989d1110e0ce5c9f4b3de9cf6c7e4a4c5ba412fb651e44",
+      "last_updated": "2026-12-16T02:08:53.049552"
     },
     "guides__best-practices.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/guides/best-practices.html",
-      "hash": "af477afe2f0797968060eaf8f1fadd385106de352763467097b15c8b46059a13",
-      "last_updated": "2026-12-15T02:12:36.165606"
+      "hash": "9ab943c192e95b60e6af22a07303664102a18ba2bf810c13df7a072491ddc465",
+      "last_updated": "2026-12-16T02:08:54.139947"
     },
     "guides__building-actions.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/guides/building-actions.html",
-      "hash": "1b00c3afca771d1a6081a1cada3f9e56d9846deb42b524f066a09ba5337d1358",
-      "last_updated": "2026-12-15T02:12:37.238470"
+      "hash": "27bdb38cac69ab7b4b3d29ef4c7f85d41c4c8c299382e10c4f05cbeeeb98434b",
+      "last_updated": "2026-12-16T02:08:55.197774"
     },
     "guides__building-actions__create-objects.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/guides/building-actions/create-objects.html",
-      "hash": "8333e1ee4d1b9569c08cf1429f404a6e9ab415d1df8e3b5d00a00d0ce9e47bcf",
-      "last_updated": "2026-12-15T02:12:38.329352"
+      "hash": "490ea7e95c19f314388dc45abb5b9ea1722a8e6e05d85b2487a1b2a140ab306e",
+      "last_updated": "2026-12-16T02:08:56.299187"
     },
     "guides__building-actions__custom-action.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/guides/building-actions/custom-action.html",
-      "hash": "c880a2a7e39fd28fa14309e4832e96170ffc72c76bb51069d2e05b0cb2d34ce7",
-      "last_updated": "2026-12-15T02:12:39.403604"
+      "hash": "47fceb6032b47ad9097bcefa680916330af7b7417cec9ddb4700f007f5d169b1",
+      "last_updated": "2026-12-16T02:08:57.365334"
     },
     "guides__building-actions__get-objects.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/guides/building-actions/get-objects.html",
-      "hash": "ad0735ad53ed15a2ec7f3d37d9fafbe1eaedeb1bd8f721294d3e58fb131f7be5",
-      "last_updated": "2026-12-15T02:12:40.464182"
+      "hash": "86a79c1c769e046038de4664c50954699367482bbb333b80afac73784a0bd787",
+      "last_updated": "2026-12-16T02:08:58.448546"
     },
     "guides__building-actions__multi-threaded-actions.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/guides/building-actions/multi-threaded-actions.html",
-      "hash": "be8ca8b9f47fcc22527538c0f198bdb61d3c052769ad6f876b9d33a5416bcbf8",
-      "last_updated": "2026-12-15T02:12:41.559041"
+      "hash": "d79f0f4242acdcc8488aec6276221ec8aef0d10a5a14d62e15e514d565790c3e",
+      "last_updated": "2026-12-16T02:08:59.539293"
     },
     "guides__building-actions__multistep-actions.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/guides/building-actions/multistep-actions.html",
-      "hash": "567cdb589e49d2dd7b81f4e5df6b71be49fe7cafd9c02ecf713caa8f37956914",
-      "last_updated": "2026-12-15T02:12:42.657986"
+      "hash": "f23c4869df5938d76d5edd10a62247e2c0c60ff6515d520ca5c035fc29fdc35a",
+      "last_updated": "2026-12-16T02:09:00.662470"
     },
     "guides__building-actions__streaming.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/guides/building-actions/streaming.html",
-      "hash": "0c33bd7af7064020845ff2b8bbc22a3b005930e69d41dc170f46a318d6229285",
-      "last_updated": "2026-12-15T02:12:43.719258"
+      "hash": "94b2c2bc193f3858470b8098a63376c3cd70c0d47ab696f8e606aaef75541690",
+      "last_updated": "2026-12-16T02:09:01.721325"
     },
     "guides__building-actions__streaming__download-stream.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/guides/building-actions/streaming/download-stream.html",
-      "hash": "b8816ace205864d3b96229cd5bc9b2be57b261877fd7c1b9af02a0ec40291da2",
-      "last_updated": "2026-12-15T02:12:44.794395"
+      "hash": "adf981aac41e0647779528d59316241c6199483668192668a6c231058a1c35d0",
+      "last_updated": "2026-12-16T02:09:02.810350"
     },
     "guides__building-actions__streaming__upload-stream-chunk-id.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/guides/building-actions/streaming/upload-stream-chunk-id.html",
-      "hash": "5f62510c5325ec16515539164d186c970c15ba202f6764a39578c4f3c706b1f5",
-      "last_updated": "2026-12-15T02:12:45.890931"
+      "hash": "4d1883e16a51abc4ddb81f8d808b3ce1b9320b9590213e88291b3852ed9ce250",
+      "last_updated": "2026-12-16T02:09:03.905514"
     },
     "guides__building-actions__streaming__upload-stream-content-range.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/guides/building-actions/streaming/upload-stream-content-range.html",
-      "hash": "cfd74b108ce04fa1df3d1346cf1328922b81ac7921a5013cca9a622e137d794d",
-      "last_updated": "2026-12-15T02:12:46.967634"
+      "hash": "b3db18b2ebfb1aec414493ef17106b760a85c94b85daf919f92beecccd6ad861",
+      "last_updated": "2026-12-16T02:09:04.995926"
     },
     "guides__building-actions__update-objects.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/guides/building-actions/update-objects.html",
-      "hash": "97fd6bc4d0af0068f727e3973a223592e3b35028296cdf07bcbad93843da0ebd",
-      "last_updated": "2026-12-15T02:12:48.053621"
+      "hash": "31775bf6de5a02712a4ff9b566fb286a1b89051096036a0d37f1a9b68ec9e6cf",
+      "last_updated": "2026-12-16T02:09:06.080771"
     },
     "guides__building-actions__wait-for-resume-actions.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/guides/building-actions/wait-for-resume-actions.html",
-      "hash": "4b17ecede0f31fd8229b1790f38cddd711b2d96d400352b1aa9054dfc02bac91",
-      "last_updated": "2026-12-15T02:12:49.130892"
+      "hash": "00d798080a37261b7e9a626c761d2e8b9815300525fee8b2b97745aa726310bd",
+      "last_updated": "2026-12-16T02:09:07.163850"
     },
     "guides__building-triggers.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/guides/building-triggers.html",
-      "hash": "26e853c5907ec81ba8a680637660129921cbce3e8b047da31a89183b0a75ea12",
-      "last_updated": "2026-12-15T02:12:50.203073"
+      "hash": "0596d9a0ae41f3f1fdb9d9d7944cdb8a9349dfccf5ea4a7de549cca4d73de6ec",
+      "last_updated": "2026-12-16T02:09:08.223205"
     },
     "guides__building-triggers__dynamic-webhook.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/guides/building-triggers/dynamic-webhook.html",
-      "hash": "72f9149fbcbd097e6ae7c45e84722851abad9e39628523b67f3f01071470b6ee",
-      "last_updated": "2026-12-15T02:12:51.295141"
+      "hash": "b05971aea6ed6ebfe8ae8aea3f5f10b42c5f819bb245fb12dfe296b124357c5a",
+      "last_updated": "2026-12-16T02:09:09.320838"
     },
     "guides__building-triggers__hybrid-triggers.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/guides/building-triggers/hybrid-triggers.html",
-      "hash": "0701c823364ed3e7492594bd223736ce10f672bcf9ea7404ae02ae4dae77fe8a",
-      "last_updated": "2026-12-15T02:12:52.395805"
+      "hash": "ee79bbf5146f1f62aaac97e015bc0c9567f10ea18f8d090e9e163264ce756326",
+      "last_updated": "2026-12-16T02:09:10.422200"
     },
     "guides__building-triggers__poll.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/guides/building-triggers/poll.html",
-      "hash": "0d47a16acf2130a11a4236f9572d002f3a0aa0196563a63401b76e495dc0bda6",
-      "last_updated": "2026-12-15T02:12:53.471925"
+      "hash": "2cdaa4b880740073e1ea82b501c4bc4c5b2a5e54a860bbd2537fa7e345782aef",
+      "last_updated": "2026-12-16T02:09:11.525234"
     },
     "guides__building-triggers__securing-webhooks.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/guides/building-triggers/securing-webhooks.html",
-      "hash": "04bf27cfc636f11281097d6a17045184c92d4ee99cb4a41481f2cc1e4aba6919",
-      "last_updated": "2026-12-15T02:12:54.529904"
+      "hash": "375960811e2f146f6f55e122ba67e043f3a7720927952967fffcba346f6a9eb3",
+      "last_updated": "2026-12-16T02:09:12.586232"
     },
     "guides__building-triggers__static-webhook.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/guides/building-triggers/static-webhook.html",
-      "hash": "45a2912cfa5ea90ac3da831547189a6ca57431538d58c9c20062bdf2848ec863",
-      "last_updated": "2026-12-15T02:12:55.626253"
+      "hash": "cfefa601068aa25a757a312bcbc3204d8514bded8ef6aa4d263be80c8efab9b9",
+      "last_updated": "2026-12-16T02:09:13.706659"
     },
     "guides__config_fields.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/guides/config_fields.html",
-      "hash": "1515d5130c21cbf7c2ac1ce29095f9435e880b03bec506124d50ab37f4b66f6a",
-      "last_updated": "2026-12-15T02:12:56.729539"
+      "hash": "778daf2114b6ce65f9244f309d52f2cfcfd82d4e321953ce2a62918e7eed1fca",
+      "last_updated": "2026-12-16T02:09:14.809006"
     },
     "guides__data-formats.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/guides/data-formats.html",
-      "hash": "b60f85550324e2b8ce4907eb04c67f12d11df8dfbba5f953a93dc66482195704",
-      "last_updated": "2026-12-15T02:12:57.778292"
+      "hash": "242f0fb3ab0454df1f933dba8a003fddc708b820a243ae44ca223a67e943bc17",
+      "last_updated": "2026-12-16T02:09:15.868485"
     },
     "guides__data-formats__form-url-encoded.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/guides/data-formats/form-url-encoded.html",
-      "hash": "454e864c81ba86c0308aac54c697b7d793d3cbadce1435ee138d0d97c2856c76",
-      "last_updated": "2026-12-15T02:12:58.837708"
+      "hash": "60b1452911ae4ef51fad248744f02515c7490cffa0b17420a74b23050db0e891",
+      "last_updated": "2026-12-16T02:09:16.933146"
     },
     "guides__data-formats__json-format.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/guides/data-formats/json-format.html",
-      "hash": "f0eee42b3ab4c4aa4b6932f5532e390fdcbe7d1c57bd3fa82127b86136d0396e",
-      "last_updated": "2026-12-15T02:12:59.903816"
+      "hash": "aec45c0f8b63f93471ad26fdf6a9c14ccb17d0f9f39ff719140ac6ac2e91521c",
+      "last_updated": "2026-12-16T02:09:18.007726"
     },
     "guides__data-formats__request_format_multipart_form.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/guides/data-formats/request_format_multipart_form.html",
-      "hash": "de2724453defd4e1a1560a766fe4c192ce3548089b9108ee00ff0fb8acc2e3d1",
-      "last_updated": "2026-12-15T02:13:00.992332"
+      "hash": "01344b225d48f73c3080292c96d634c078fbae7f05a7176cf40ab10e6382decc",
+      "last_updated": "2026-12-16T02:09:19.076150"
     },
     "guides__data-formats__xml-format.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/guides/data-formats/xml-format.html",
-      "hash": "c680c466fa194e6d791f432ff67b4443881f035385f3d7af415df19b8419d192",
-      "last_updated": "2026-12-15T02:13:02.159121"
+      "hash": "92838b4cbf92a15380bb4965b67bb961d403eb0425fbe1520ed8052e2af72cb7",
+      "last_updated": "2026-12-16T02:09:20.290613"
     },
     "guides__debugging.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/guides/debugging.html",
-      "hash": "3444409e5e96c2b5e5a0d980300f78b1e4db48ee14e8d2c83ab1923835f04c24",
-      "last_updated": "2026-12-15T02:13:03.226746"
+      "hash": "6170472224e9456914a5ed71491874b3186eed14d056064738d83ec0840361c9",
+      "last_updated": "2026-12-16T02:09:21.356870"
     },
     "guides__error-handling.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/guides/error-handling.html",
-      "hash": "56a63294c06dc765938fbabf6d138a6e95f524737ffb1c65fb47c21388fb8391",
-      "last_updated": "2026-12-15T02:13:04.314736"
+      "hash": "59a36120453e38ba4a11aa0feca098999201f18558c492e47d789be49d7500e0",
+      "last_updated": "2026-12-16T02:09:22.445427"
     },
     "guides__examples.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/guides/examples.html",
-      "hash": "8e6ba370597ac2f8cf4bb069f7d2e7964ca5d899ecf5768234dfb8d6137409f0",
-      "last_updated": "2026-12-15T02:13:05.381671"
+      "hash": "6d02d904058da532471b6cc7d46cd391627ca4c58aef4b98732738b242512349",
+      "last_updated": "2026-12-16T02:09:23.493693"
     },
     "guides__trigger-limit.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/guides/trigger-limit.html",
-      "hash": "e5e75d911d8b019a2177d70d868f9c3fd8873abb54eb218c1d5c98dec3dbc35b",
-      "last_updated": "2026-12-15T02:13:06.450346"
+      "hash": "3ca26d9a9de5e1f685ad32d93b0674e4f38f22946e9675a85014079d6ad266a0",
+      "last_updated": "2026-12-16T02:09:24.575199"
     },
     "guides__walkthrough.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/guides/walkthrough.html",
-      "hash": "b5c2b2d6a6933abb077baa8aa4722b14690c613c449118338df476ead6f078f7",
-      "last_updated": "2026-12-15T02:13:07.729257"
+      "hash": "8eb6d67595f2479167b3439213b40da0ab91ad37afb9457196933faabd62fe8d",
+      "last_updated": "2026-12-16T02:09:25.700484"
     },
     "limits.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/limits.html",
-      "hash": "09dae73faa95913b13fc8118c8da3aa067727655c10e462561beb2f3f0bfdc88",
-      "last_updated": "2026-12-15T02:13:08.796403"
+      "hash": "920395788376dde178d56da8797968d8c74e11ed14bb618f54c4e5ebbb58ac65",
+      "last_updated": "2026-12-16T02:09:26.762543"
     },
     "quickstart.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/quickstart.html",
-      "hash": "22050eef94a20233a943939a8547da37369433b1475e25774914f9bab3d50b1a",
-      "last_updated": "2026-12-15T02:13:09.848418"
+      "hash": "bc698efbd76c125b428d05e880e02a8087095995c9e57773966ac8b90aa310e8",
+      "last_updated": "2026-12-16T02:09:27.822532"
     },
     "quickstart__FAQ.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/quickstart/FAQ.html",
-      "hash": "f35ca10d2dd7ff406684c8507ba3eba17092a740cdfdd34d0f659287bb1b833d",
-      "last_updated": "2026-12-15T02:13:10.918857"
+      "hash": "0acb4a5d99312d69410e8a046b72760d7a842c85705196e8ac5f98b5c5eaf353",
+      "last_updated": "2026-12-16T02:09:28.882133"
     },
     "quickstart__debugging.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/quickstart/debugging.html",
-      "hash": "43beda475e443b0212d7809359d3d63bf20aafdb55ba9f0735a75c2ba9576318",
-      "last_updated": "2026-12-15T02:13:11.974288"
+      "hash": "fdb1550676e2eb68ad70a476a929dfbd05a652857372d2e109e69b314a5de8dd",
+      "last_updated": "2026-12-16T02:09:29.968764"
     },
     "quickstart__sharing.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/quickstart/sharing.html",
-      "hash": "b4ed0624686bd4a77357b5456f73b1d6815d89b0fcebf6dabf641c731c2e58e8",
-      "last_updated": "2026-12-15T02:13:13.053090"
+      "hash": "a8b88f6e9e08ab027c6439b5abb9292e808e7958694c30691e52930577cba75f",
+      "last_updated": "2026-12-16T02:09:31.045270"
     },
     "quickstart__version-control.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/quickstart/version-control.html",
-      "hash": "e316e9677fef9b02edd4098dabb88505423f8d4495814249570c69bf89fd4c77",
-      "last_updated": "2026-12-15T02:13:14.124368"
+      "hash": "9eed3ae05cc8f715d8cbec8bcc35a5f9539e643724a50cdc7a744b7758bd9549",
+      "last_updated": "2026-12-16T02:09:32.102912"
     },
     "sdk-reference.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/sdk-reference.html",
-      "hash": "e9526409acb966714b417b8324dba7c29e72404b25ca775b4113975d88b6902c",
-      "last_updated": "2026-12-15T02:13:15.198333"
+      "hash": "88aa52e9cedef6202ae21efe7eddb7b71cf934de9c3d860c5f21b6c848a69a47",
+      "last_updated": "2026-12-16T02:09:33.165483"
     },
     "sdk-reference__actions.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/sdk-reference/actions.html",
-      "hash": "09d50bd47060ffcdd802c97eb6725067b3c613b636e2be017fdfb978f705184c",
-      "last_updated": "2026-12-15T02:13:16.334743"
+      "hash": "419fd3b2c95e7c70f748634c150a601525bae561fe4d2b318af333d98de82081",
+      "last_updated": "2026-12-16T02:09:34.322923"
     },
     "sdk-reference__connection.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/sdk-reference/connection.html",
-      "hash": "bf9497548e082098101589f0d8fabc33568ed55ca28a0d62ce460aa3ea36bf4f",
-      "last_updated": "2026-12-15T02:13:17.408751"
+      "hash": "a478be79795aaf4259b4f45208c105d2e0c06934d404f6f10b4949c619766f95",
+      "last_updated": "2026-12-16T02:09:35.436045"
     },
     "sdk-reference__connection__authorization.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/sdk-reference/connection/authorization.html",
-      "hash": "79c22d4a3d75393b46be13a0cb5bb0ca9242560cb8c38a2edfeeacb55c793db7",
-      "last_updated": "2026-12-15T02:13:18.539475"
+      "hash": "fdaca35b14996a6cd181519525bb76e1c903c885778dd7c6cbb8d8953ec81222",
+      "last_updated": "2026-12-16T02:09:36.600721"
     },
     "sdk-reference__custom-action.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/sdk-reference/custom-action.html",
-      "hash": "38c411f39c8149df2212686877afd0b2a857f0c6b1cc89f8715e49ee6179faa9",
-      "last_updated": "2026-12-15T02:13:19.607215"
+      "hash": "268337c25ec10c160f366a1241bd0684d00223539d5bfb602ad6a8dda5650df9",
+      "last_updated": "2026-12-16T02:09:37.668222"
     },
     "sdk-reference__http.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/sdk-reference/http.html",
-      "hash": "d09707a488065909d7993cc6f1214be14edd8ad5a1754ba4d0421b011c50b952",
-      "last_updated": "2026-12-15T02:13:20.712065"
+      "hash": "c5247c748217523264f33133fca63a679c07887b8081d6a7c2d541785a8c003d",
+      "last_updated": "2026-12-16T02:09:38.772038"
     },
     "sdk-reference__methods.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/sdk-reference/methods.html",
-      "hash": "21483381b23f300a1324d73df60599dcd59015c1771e04da7b85afc5c87b1f48",
-      "last_updated": "2026-12-15T02:13:21.787008"
+      "hash": "b8fe9c02917259c3f66d54f7237777e2c95d3d2a8e7dfc8a6ee7dc3706f1ce78",
+      "last_updated": "2026-12-16T02:09:39.835149"
     },
     "sdk-reference__object_definitions.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/sdk-reference/object_definitions.html",
-      "hash": "5d76371111ee7f4830d463983025e277a4707ba397f33b8318d9981f7ca1ec06",
-      "last_updated": "2026-12-15T02:13:22.852165"
+      "hash": "c4cf8ddee9f3547c86792bbafc663bbb62ea2ee4576917ac361c71fa87db1991",
+      "last_updated": "2026-12-16T02:09:40.926413"
     },
     "sdk-reference__picklists.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/sdk-reference/picklists.html",
-      "hash": "59bd6bc110380a08292b0d0700be37420d08c9c4198ba7ee0c64ad02ac3a8ff5",
-      "last_updated": "2026-12-15T02:13:23.937144"
+      "hash": "16b0c0f01ada25428e606bbf82c43c61eb1ff323ad67cb1ad6f4a80f31e80de8",
+      "last_updated": "2026-12-16T02:09:42.033266"
     },
     "sdk-reference__ruby_methods.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/sdk-reference/ruby_methods.html",
-      "hash": "23c36748e55393f3248904e65bea28972c6b6e8a2ea7e39c13a1c448ef44fc15",
-      "last_updated": "2026-12-15T02:13:25.163633"
+      "hash": "0d8acdde81fd2916dc0982ef86cc533c37979cc95369c8290a5e3085d03cfdf0",
+      "last_updated": "2026-12-16T02:09:43.346351"
     },
     "sdk-reference__schema.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/sdk-reference/schema.html",
-      "hash": "336e278f3cb009abf2336fcd31a006d24c61fda8b89eb3f61cad9203b2681c83",
-      "last_updated": "2026-12-15T02:13:26.286255"
+      "hash": "9207be547013c1defb9ef23e2c271106c0bfa5f75c3f422eb35e86a395dc993f",
+      "last_updated": "2026-12-16T02:09:44.500763"
     },
     "sdk-reference__streams.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/sdk-reference/streams.html",
-      "hash": "aa21a8a806e9348bd440bd803e0a41ab30fc4d906687a4bc76a718fb27034500",
-      "last_updated": "2026-12-15T02:13:27.353160"
+      "hash": "151c0d7bad4becdf1aac11cb5b16b3b71e309c00899bf58a07abd66bd73e38ee",
+      "last_updated": "2026-12-16T02:09:45.575266"
     },
     "sdk-reference__test.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/sdk-reference/test.html",
-      "hash": "1bb1d96e8e8c283d5f79246d887d29da449cfe797e73561a2d1f8f8947345ecb",
-      "last_updated": "2026-12-15T02:13:28.412002"
+      "hash": "2bdcbbd4c1303f016dd543f166488c787eecf3d8146f07f2d6abad7a54e57581",
+      "last_updated": "2026-12-16T02:09:46.641054"
     },
     "sdk-reference__triggers.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/sdk-reference/triggers.html",
-      "hash": "aae17255fe3f18f07a2c8db3a79384e70458afda654abfc56f9287c943c1fdfd",
-      "last_updated": "2026-12-15T02:13:29.576493"
+      "hash": "5e507e1d581e847003249b5b7b776b221d3ad9ddfc113e080ba50582d0d9b418",
+      "last_updated": "2026-12-16T02:09:47.841009"
     },
     "sdk-reference__whitelist-removal.md": {
       "original_url": "https://docs.workato.com/en/developing-connectors/sdk/sdk-reference/whitelist-removal.html",
-      "hash": "ee37e7b57cb3643bdd940a0ffb356dd77f3d7b93812a606c769e923d328a8d8c",
-      "last_updated": "2026-12-15T02:13:30.655735"
+      "hash": "9d349f9d352499ae3e3e41b6b18bb63f1a9d8f9e52a3f5f81ef7dc49c4939b8d",
+      "last_updated": "2026-12-16T02:09:48.897924"
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-15T02:13:30.656497",
-    "fetch_duration_seconds": 97.454761,
+    "last_fetch_completed": "2026-12-16T02:09:48.898751",
+    "fetch_duration_seconds": 97.551797,
     "pages_processed": 90,
     "pages_saved_successfully": 90,
     "pages_failed": 0,
@@ -465,7 +465,7 @@
     "fetch_tool_version": "3.0",
     "fetch_method": "hardcoded_urls"
   },
-  "last_updated": "2026-12-15T02:13:30.656518",
+  "last_updated": "2026-12-16T02:09:48.898766",
   "base_url": "https://raw.githubusercontent.com/kreitter/workato-sdk-docs/main/docs/",
   "github_repository": "kreitter/workato-sdk-docs",
   "github_ref": "main",

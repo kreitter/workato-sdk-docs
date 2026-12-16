@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/cli/guides/security-guidelines.html
-> **Fetched**: 2026-12-15T02:12:09.875134
+> **Fetched**: 2026-12-16T02:08:27.998090
 
 ---
 
