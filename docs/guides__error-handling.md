@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/guides/error-handling.html
-> **Fetched**: 2026-12-17T02:10:08.745727
+> **Fetched**: 2026-12-18T02:09:48.949509
 
 ---
 
