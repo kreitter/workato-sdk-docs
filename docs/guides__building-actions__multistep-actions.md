@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/guides/building-actions/multistep-actions.html
-> **Fetched**: 2026-12-18T02:09:26.282662
+> **Fetched**: 2026-12-19T02:08:34.375433
 
 ---
 

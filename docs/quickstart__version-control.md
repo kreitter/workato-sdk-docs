@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/quickstart/version-control.html
-> **Fetched**: 2026-12-18T02:09:58.996148
+> **Fetched**: 2026-12-19T02:09:06.019762
 
 ---
 
