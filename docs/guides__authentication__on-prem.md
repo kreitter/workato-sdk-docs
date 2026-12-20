@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/guides/authentication/on-prem.html
-> **Fetched**: 2026-12-19T02:08:26.714102
+> **Fetched**: 2026-12-20T02:08:54.361169
 
 ---
 

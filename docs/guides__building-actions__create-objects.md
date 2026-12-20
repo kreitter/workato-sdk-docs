@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/guides/building-actions/create-objects.html
-> **Fetched**: 2026-12-19T02:08:29.991060
+> **Fetched**: 2026-12-20T02:08:57.538008
 
 ---
 
