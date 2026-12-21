@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/guides/building-triggers/hybrid-triggers.html
-> **Fetched**: 2026-12-20T02:09:11.394142
+> **Fetched**: 2026-12-21T02:10:35.932834
 
 ---
 
