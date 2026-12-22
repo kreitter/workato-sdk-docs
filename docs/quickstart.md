@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/quickstart.html
-> **Fetched**: 2026-12-21T02:10:55.551727
+> **Fetched**: 2026-12-22T02:10:11.804283
 
 ---
 
@@ -17,8 +17,6 @@
 [Start for free](<https://app.trial.workato.com/users/sign_up_trial?utm_content=docs_nav>)
 
 [Connector SDK](</en/developing-connectors/sdk>)
-
-Are you an LLM? You can read better optimized documentation at /en/developing-connectors/sdk/quickstart.md for this page in Markdown format
 
 # Using the Workato Connector SDK [​](<#using-the-workato-connector-sdk>)
 

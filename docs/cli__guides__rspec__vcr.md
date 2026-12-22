@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/cli/guides/rspec/vcr.html
-> **Fetched**: 2026-12-21T02:09:40.755906
+> **Fetched**: 2026-12-22T02:09:05.204715
 
 ---
 
@@ -21,8 +21,6 @@
 [CLI](</en/developing-connectors/sdk/cli>)
 
 Guides
-
-Are you an LLM? You can read better optimized documentation at /en/developing-connectors/sdk/cli/guides/rspec/vcr.md for this page in Markdown format
 
 # How-to guides - Setting up VCR for your unit tests [​](<#how-to-guides-setting-up-vcr-for-your-unit-tests>)
 

@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/sdk-reference/object_definitions.html
-> **Fetched**: 2026-12-21T02:11:13.664634
+> **Fetched**: 2026-12-22T02:10:25.590546
 
 ---
 
@@ -21,8 +21,6 @@
 [SDK reference](</en/developing-connectors/sdk/sdk-reference>)
 
 Connector key reference
-
-Are you an LLM? You can read better optimized documentation at /en/developing-connectors/sdk/sdk-reference/object_definitions.md for this page in Markdown format
 
 # SDK Reference - `object_definitions` [​](<#sdk-reference-object-definitions>)
 

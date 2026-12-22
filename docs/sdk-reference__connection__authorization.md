@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/sdk-reference/connection/authorization.html
-> **Fetched**: 2026-12-21T02:11:06.537806
+> **Fetched**: 2026-12-22T02:10:20.998544
 
 ---
 
@@ -21,8 +21,6 @@
 [SDK reference](</en/developing-connectors/sdk/sdk-reference>)
 
 Connector key reference
-
-Are you an LLM? You can read better optimized documentation at /en/developing-connectors/sdk/sdk-reference/connection/authorization.md for this page in Markdown format
 
 # SDK Reference - `authorization` [​](<#sdk-reference-authorization>)
 
@@ -638,7 +636,7 @@ Type| Lambda function
 Required| False.  
 Description| The lambda allows you to display additional information about the connection object. You can make an HTTP request to retrieve user identity details, or reference existing values from the connection object. Refer to the [acquire lambda documentation](</en/developing-connectors/sdk/sdk-reference/connection/authorization#acquire>) for details on appending values from the acquire lambda to the connection object. You can reference these values in the `identity` lambda.  
 Possible arguments| `connection` \- A hash representing inputs defined in the `Connection` object.  
-Expected output| A string containing details about the connection (for example, "[[email protected]](</cdn-cgi/l/email-protection#186d6b7d6a587d60797568747d367b7775>)", "Refresh token expires in 86400 seconds")  
+Expected output| A string containing details about the connection (for example, "[[email protected]](</cdn-cgi/l/email-protection#522721372012372a333f223e377c313d3f>)", "Refresh token expires in 86400 seconds")  
 |   
 Example - identity
 

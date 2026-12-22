@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/cli/guides/rspec/writing_tests.html
-> **Fetched**: 2026-12-21T02:09:41.920177
+> **Fetched**: 2026-12-22T02:09:06.400266
 
 ---
 
@@ -21,8 +21,6 @@
 [CLI](</en/developing-connectors/sdk/cli>)
 
 Guides
-
-Are you an LLM? You can read better optimized documentation at /en/developing-connectors/sdk/cli/guides/rspec/writing_tests.md for this page in Markdown format
 
 # How-to guides - Writing tests for triggers/actions [​](<#how-to-guides-writing-tests-for-triggers-actions>)
 

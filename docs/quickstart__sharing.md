@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/quickstart/sharing.html
-> **Fetched**: 2026-12-21T02:10:59.765754
+> **Fetched**: 2026-12-22T02:10:15.202006
 
 ---
 
@@ -19,8 +19,6 @@
 [Connector SDK](</en/developing-connectors/sdk>)
 
 [Platform quickstart](</en/developing-connectors/sdk/quickstart>)
-
-Are you an LLM? You can read better optimized documentation at /en/developing-connectors/sdk/quickstart/sharing.md for this page in Markdown format
 
 # Share a connector [​](<#sharing-your-connector>)
 

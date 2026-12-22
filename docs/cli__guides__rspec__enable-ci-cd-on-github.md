@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/cli/guides/rspec/enable-ci-cd-on-github.html
-> **Fetched**: 2026-12-21T02:09:38.090693
+> **Fetched**: 2026-12-22T02:09:02.834876
 
 ---
 
@@ -21,8 +21,6 @@
 [CLI](</en/developing-connectors/sdk/cli>)
 
 Guides
-
-Are you an LLM? You can read better optimized documentation at /en/developing-connectors/sdk/cli/guides/rspec/enable-ci-cd-on-github.md for this page in Markdown format
 
 # Enabling CI/CD on GitHub [​](<#enabling-ci-cd-on-github>)
 

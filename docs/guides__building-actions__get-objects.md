@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/guides/building-actions/get-objects.html
-> **Fetched**: 2026-12-21T02:10:22.980980
+> **Fetched**: 2026-12-22T02:09:40.475548
 
 ---
 
@@ -21,8 +21,6 @@
 [How-to guides](</en/developing-connectors/sdk/guides>)
 
 [Building actions ](</en/developing-connectors/sdk/guides/building-actions>)
-
-Are you an LLM? You can read better optimized documentation at /en/developing-connectors/sdk/guides/building-actions/get-objects.md for this page in Markdown format
 
 # How-to guides - Get (Retrieve) objects [​](<#how-to-guides-get-retrieve-objects>)
 

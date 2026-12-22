@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/guides/data-formats.html
-> **Fetched**: 2026-12-21T02:10:42.996739
+> **Fetched**: 2026-12-22T02:09:59.065455
 
 ---
 
@@ -19,8 +19,6 @@
 [Connector SDK](</en/developing-connectors/sdk>)
 
 [How-to guides](</en/developing-connectors/sdk/guides>)
-
-Are you an LLM? You can read better optimized documentation at /en/developing-connectors/sdk/guides/data-formats.md for this page in Markdown format
 
 # Handling different data formats [​](<#handling-different-data-formats>)
 

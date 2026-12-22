@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/guides/building-triggers/hybrid-triggers.html
-> **Fetched**: 2026-12-21T02:10:35.932834
+> **Fetched**: 2026-12-22T02:09:53.121938
 
 ---
 
@@ -21,8 +21,6 @@
 [How-to guides](</en/developing-connectors/sdk/guides>)
 
 [Building triggers](</en/developing-connectors/sdk/guides/building-triggers>)
-
-Are you an LLM? You can read better optimized documentation at /en/developing-connectors/sdk/guides/building-triggers/hybrid-triggers.md for this page in Markdown format
 
 # How-to guides - Hybrid polling + webhook triggers [​](<#how-to-guides-hybrid-polling-webhook-triggers>)
 

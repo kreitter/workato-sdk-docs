@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/guides/advanced-connector-guide/introduction.html
-> **Fetched**: 2026-12-21T02:09:59.438083
+> **Fetched**: 2026-12-22T02:09:20.806015
 
 ---
 
@@ -19,8 +19,6 @@
 [Connector SDK](</en/developing-connectors/sdk>)
 
 [How-to guides](</en/developing-connectors/sdk/guides>)
-
-Are you an LLM? You can read better optimized documentation at /en/developing-connectors/sdk/guides/advanced-connector-guide/introduction.md for this page in Markdown format
 
 # Workato advanced connector building guide [​](<#workato-advanced-connector-building-guide>)
 

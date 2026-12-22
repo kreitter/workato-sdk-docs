@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/cli/guides/cli/test.html
-> **Fetched**: 2026-12-21T02:09:31.484291
+> **Fetched**: 2026-12-22T02:08:56.867052
 
 ---
 
@@ -21,8 +21,6 @@
 [CLI](</en/developing-connectors/sdk/cli>)
 
 Guides
-
-Are you an LLM? You can read better optimized documentation at /en/developing-connectors/sdk/cli/guides/cli/test.md for this page in Markdown format
 
 # How-to guides - Running your test lambda on CLI [​](<#how-to-guides-running-your-test-lambda-on-cli>)
 

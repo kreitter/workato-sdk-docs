@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/guides/building-actions/multi-threaded-actions.html
-> **Fetched**: 2026-12-21T02:10:24.535478
+> **Fetched**: 2026-12-22T02:09:41.680378
 
 ---
 
@@ -21,8 +21,6 @@
 [How-to guides](</en/developing-connectors/sdk/guides>)
 
 [Building actions ](</en/developing-connectors/sdk/guides/building-actions>)
-
-Are you an LLM? You can read better optimized documentation at /en/developing-connectors/sdk/guides/building-actions/multi-threaded-actions.md for this page in Markdown format
 
 # How-to guides - Multi-threaded actions [​](<#how-to-guides-multi-threaded-actions>)
 

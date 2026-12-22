@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/cli/reference/rspec-commands.html
-> **Fetched**: 2026-12-21T02:09:49.504927
+> **Fetched**: 2026-12-22T02:09:12.404712
 
 ---
 
@@ -21,8 +21,6 @@
 [CLI](</en/developing-connectors/sdk/cli>)
 
 Reference
-
-Are you an LLM? You can read better optimized documentation at /en/developing-connectors/sdk/cli/reference/rspec-commands.md for this page in Markdown format
 
 # RSpec Reference [​](<#rspec-reference>)
 

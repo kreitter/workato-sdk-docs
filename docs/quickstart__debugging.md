@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/quickstart/debugging.html
-> **Fetched**: 2026-12-21T02:10:58.628703
+> **Fetched**: 2026-12-22T02:10:14.094674
 
 ---
 
@@ -19,8 +19,6 @@
 [Connector SDK](</en/developing-connectors/sdk>)
 
 [Platform quickstart](</en/developing-connectors/sdk/quickstart>)
-
-Are you an LLM? You can read better optimized documentation at /en/developing-connectors/sdk/quickstart/debugging.md for this page in Markdown format
 
 # Use the Test code tab [​](<#using-the-test-code-tab>)
 

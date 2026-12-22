@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/guides/building-actions/custom-action.html
-> **Fetched**: 2026-12-21T02:10:20.925310
+> **Fetched**: 2026-12-22T02:09:39.296598
 
 ---
 
@@ -21,8 +21,6 @@
 [How-to guides](</en/developing-connectors/sdk/guides>)
 
 [Building actions ](</en/developing-connectors/sdk/guides/building-actions>)
-
-Are you an LLM? You can read better optimized documentation at /en/developing-connectors/sdk/guides/building-actions/custom-action.md for this page in Markdown format
 
 # How-to guides - Enabling custom actions [​](<#how-to-guides-enabling-custom-actions>)
 

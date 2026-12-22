@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/cli/guides/cli/actions.html
-> **Fetched**: 2026-12-21T02:09:21.663273
+> **Fetched**: 2026-12-22T02:08:50.840702
 
 ---
 
@@ -21,8 +21,6 @@
 [CLI](</en/developing-connectors/sdk/cli>)
 
 Guides
-
-Are you an LLM? You can read better optimized documentation at /en/developing-connectors/sdk/cli/guides/cli/actions.md for this page in Markdown format
 
 # How-to guides - Running actions on CLI [​](<#how-to-guides-running-actions-on-cli>)
 

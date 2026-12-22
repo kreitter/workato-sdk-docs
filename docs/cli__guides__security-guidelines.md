@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/cli/guides/security-guidelines.html
-> **Fetched**: 2026-12-21T02:09:43.060987
+> **Fetched**: 2026-12-22T02:09:07.553683
 
 ---
 
@@ -19,8 +19,6 @@
 [Connector SDK](</en/developing-connectors/sdk>)
 
 [CLI](</en/developing-connectors/sdk/cli>)
-
-Are you an LLM? You can read better optimized documentation at /en/developing-connectors/sdk/cli/guides/security-guidelines.md for this page in Markdown format
 
 # Securing Your Connector Project [​](<#securing-your-connector-project>)
 

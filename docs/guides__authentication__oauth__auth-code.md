@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/guides/authentication/oauth/auth-code.html
-> **Fetched**: 2026-12-21T02:10:12.035300
+> **Fetched**: 2026-12-22T02:09:31.275688
 
 ---
 
@@ -21,8 +21,6 @@
 [How-to guides](</en/developing-connectors/sdk/guides>)
 
 [API authorization](</en/developing-connectors/sdk/guides/authentication>)
-
-Are you an LLM? You can read better optimized documentation at /en/developing-connectors/sdk/guides/authentication/oauth/auth-code.md for this page in Markdown format
 
 # How-to Guide - OAuth 2.0 Authorization Code Variant [​](<#how-to-guide-oauth-2-0-authorization-code-variant>)
 

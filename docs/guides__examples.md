@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/guides/examples.html
-> **Fetched**: 2026-12-21T02:10:51.159129
+> **Fetched**: 2026-12-22T02:10:07.213183
 
 ---
 
@@ -21,8 +21,6 @@
 [How-to guides](</en/developing-connectors/sdk/guides>)
 
 Tips
-
-Are you an LLM? You can read better optimized documentation at /en/developing-connectors/sdk/guides/examples.md for this page in Markdown format
 
 # Connector Examples [​](<#connector-examples>)
 

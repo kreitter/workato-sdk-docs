@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/cli/reference/cli-project-directory-reference.html
-> **Fetched**: 2026-12-21T02:09:47.695330
+> **Fetched**: 2026-12-22T02:09:11.222745
 
 ---
 
@@ -21,8 +21,6 @@
 [CLI](</en/developing-connectors/sdk/cli>)
 
 Reference
-
-Are you an LLM? You can read better optimized documentation at /en/developing-connectors/sdk/cli/reference/cli-project-directory-reference.md for this page in Markdown format
 
 # SDK - Project Directory and File Reference [​](<#sdk-project-directory-and-file-reference>)
 

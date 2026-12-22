@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/cli/guides/cli/pick_lists.html
-> **Fetched**: 2026-12-21T02:09:30.311440
+> **Fetched**: 2026-12-22T02:08:55.586167
 
 ---
 
@@ -21,8 +21,6 @@
 [CLI](</en/developing-connectors/sdk/cli>)
 
 Guides
-
-Are you an LLM? You can read better optimized documentation at /en/developing-connectors/sdk/cli/guides/cli/pick_lists.md for this page in Markdown format
 
 # How-to guides - Running Picklists on CLI [​](<#how-to-guides-running-picklists-on-cli>)
 

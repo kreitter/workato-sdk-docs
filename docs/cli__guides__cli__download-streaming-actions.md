@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/cli/guides/cli/download-streaming-actions.html
-> **Fetched**: 2026-12-21T02:09:22.891712
+> **Fetched**: 2026-12-22T02:08:52.024447
 
 ---
 
@@ -21,8 +21,6 @@
 [CLI](</en/developing-connectors/sdk/cli>)
 
 Guides
-
-Are you an LLM? You can read better optimized documentation at /en/developing-connectors/sdk/cli/guides/cli/download-streaming-actions.md for this page in Markdown format
 
 # How-to guides - Running streaming download actions/triggers on CLI [​](<#how-to-guides-running-streaming-download-actions-triggers-on-cli>)
 

@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/guides/authentication/basic-authentication.html
-> **Fetched**: 2026-12-21T02:10:04.159413
+> **Fetched**: 2026-12-22T02:09:25.558913
 
 ---
 
@@ -21,8 +21,6 @@
 [How-to guides](</en/developing-connectors/sdk/guides>)
 
 [API authorization](</en/developing-connectors/sdk/guides/authentication>)
-
-Are you an LLM? You can read better optimized documentation at /en/developing-connectors/sdk/guides/authentication/basic-authentication.md for this page in Markdown format
 
 # How-to Guide - Basic Authentication [​](<#how-to-guide-basic-authentication>)
 

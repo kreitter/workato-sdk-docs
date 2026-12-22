@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/cli/guides/troubleshooting.html
-> **Fetched**: 2026-12-21T02:09:44.190817
+> **Fetched**: 2026-12-22T02:09:08.873776
 
 ---
 
@@ -21,8 +21,6 @@
 [CLI](</en/developing-connectors/sdk/cli>)
 
 Guides
-
-Are you an LLM? You can read better optimized documentation at /en/developing-connectors/sdk/cli/guides/troubleshooting.md for this page in Markdown format
 
 # Troubleshooting - FAQ [​](<#troubleshooting-faq>)
 

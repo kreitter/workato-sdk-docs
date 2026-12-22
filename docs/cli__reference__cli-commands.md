@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/cli/reference/cli-commands.html
-> **Fetched**: 2026-12-21T02:09:45.962882
+> **Fetched**: 2026-12-22T02:09:10.043652
 
 ---
 
@@ -21,8 +21,6 @@
 [CLI](</en/developing-connectors/sdk/cli>)
 
 Reference
-
-Are you an LLM? You can read better optimized documentation at /en/developing-connectors/sdk/cli/reference/cli-commands.md for this page in Markdown format
 
 # CLI Command Reference [​](<#cli-command-reference>)
 

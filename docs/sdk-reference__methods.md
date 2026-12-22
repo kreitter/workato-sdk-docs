@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/sdk-reference/methods.html
-> **Fetched**: 2026-12-21T02:11:12.579239
+> **Fetched**: 2026-12-22T02:10:24.400332
 
 ---
 
@@ -21,8 +21,6 @@
 [SDK reference](</en/developing-connectors/sdk/sdk-reference>)
 
 Connector key reference
-
-Are you an LLM? You can read better optimized documentation at /en/developing-connectors/sdk/sdk-reference/methods.md for this page in Markdown format
 
 # SDK Reference - `methods` [​](<#sdk-reference-methods>)
 

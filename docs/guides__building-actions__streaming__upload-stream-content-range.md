@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/guides/building-actions/streaming/upload-stream-content-range.html
-> **Fetched**: 2026-12-21T02:10:30.214762
+> **Fetched**: 2026-12-22T02:09:47.283671
 
 ---
 
@@ -21,8 +21,6 @@
 [How-to guides](</en/developing-connectors/sdk/guides>)
 
 [File streaming operations](</en/developing-connectors/sdk/guides/building-actions/streaming>)
-
-Are you an LLM? You can read better optimized documentation at /en/developing-connectors/sdk/guides/building-actions/streaming/upload-stream-content-range.md for this page in Markdown format
 
 # How-to guides - Upload file via file streaming (Content-Range headers) [​](<#how-to-guides-upload-file-via-file-streaming-content-range-headers>)
 

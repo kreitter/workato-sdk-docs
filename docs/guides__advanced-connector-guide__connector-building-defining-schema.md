@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/guides/advanced-connector-guide/connector-building-defining-schema.html
-> **Fetched**: 2026-12-21T02:09:55.395246
+> **Fetched**: 2026-12-22T02:09:18.453938
 
 ---
 
@@ -21,8 +21,6 @@
 [How-to guides](</en/developing-connectors/sdk/guides>)
 
 [Advanced connector guide](</en/developing-connectors/sdk/guides/advanced-connector-guide/introduction>)
-
-Are you an LLM? You can read better optimized documentation at /en/developing-connectors/sdk/guides/advanced-connector-guide/connector-building-defining-schema.md for this page in Markdown format
 
 # Connector building - Defining schema for your objects [​](<#connector-building-defining-schema-for-your-objects>)
 

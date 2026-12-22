@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/guides/authentication/on-prem.html
-> **Fetched**: 2026-12-21T02:10:16.385714
+> **Fetched**: 2026-12-22T02:09:34.754078
 
 ---
 
@@ -21,8 +21,6 @@
 [How-to guides](</en/developing-connectors/sdk/guides>)
 
 [API authorization](</en/developing-connectors/sdk/guides/authentication>)
-
-Are you an LLM? You can read better optimized documentation at /en/developing-connectors/sdk/guides/authentication/on-prem.md for this page in Markdown format
 
 # How-to guide - OPA authentication [​](<#how-to-guide-opa-authentication>)
 

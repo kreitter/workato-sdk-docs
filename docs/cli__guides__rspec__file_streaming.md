@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/cli/guides/rspec/file_streaming.html
-> **Fetched**: 2026-12-21T02:09:39.284769
+> **Fetched**: 2026-12-22T02:09:04.044032
 
 ---
 
@@ -21,8 +21,6 @@
 [CLI](</en/developing-connectors/sdk/cli>)
 
 Guides
-
-Are you an LLM? You can read better optimized documentation at /en/developing-connectors/sdk/cli/guides/rspec/file_streaming.md for this page in Markdown format
 
 # How-to guides - Writing tests for streaming triggers/actions [​](<#how-to-guides-writing-tests-for-streaming-triggers-actions>)
 

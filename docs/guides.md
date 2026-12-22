@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/guides.html
-> **Fetched**: 2026-12-21T02:09:50.609906
+> **Fetched**: 2026-12-22T02:09:13.584383
 
 ---
 
@@ -17,8 +17,6 @@
 [Start for free](<https://app.trial.workato.com/users/sign_up_trial?utm_content=docs_nav>)
 
 [Connector SDK](</en/developing-connectors/sdk>)
-
-Are you an LLM? You can read better optimized documentation at /en/developing-connectors/sdk/guides.md for this page in Markdown format
 
 # Connector how-to guides [​](<#connector-how-to-guides>)
 

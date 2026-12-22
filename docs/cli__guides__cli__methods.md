@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/cli/guides/cli/methods.html
-> **Fetched**: 2026-12-21T02:09:25.875906
+> **Fetched**: 2026-12-22T02:08:53.225872
 
 ---
 
@@ -21,8 +21,6 @@
 [CLI](</en/developing-connectors/sdk/cli>)
 
 Guides
-
-Are you an LLM? You can read better optimized documentation at /en/developing-connectors/sdk/cli/guides/cli/methods.md for this page in Markdown format
 
 # How-to guides - Running methods on CLI [​](<#how-to-guides-running-methods-on-cli>)
 

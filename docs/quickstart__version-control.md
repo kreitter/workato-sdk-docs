@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/quickstart/version-control.html
-> **Fetched**: 2026-12-21T02:11:01.088626
+> **Fetched**: 2026-12-22T02:10:16.377465
 
 ---
 
@@ -19,8 +19,6 @@
 [Connector SDK](</en/developing-connectors/sdk>)
 
 [Platform quickstart](</en/developing-connectors/sdk/quickstart>)
-
-Are you an LLM? You can read better optimized documentation at /en/developing-connectors/sdk/quickstart/version-control.md for this page in Markdown format
 
 # Version control [​](<#version-control>)
 

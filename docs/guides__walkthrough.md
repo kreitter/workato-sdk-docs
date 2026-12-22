@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/guides/walkthrough.html
-> **Fetched**: 2026-12-21T02:10:53.364023
+> **Fetched**: 2026-12-22T02:10:09.543575
 
 ---
 
@@ -19,8 +19,6 @@
 [Connector SDK](</en/developing-connectors/sdk>)
 
 [How-to guides](</en/developing-connectors/sdk/guides>)
-
-Are you an LLM? You can read better optimized documentation at /en/developing-connectors/sdk/guides/walkthrough.md for this page in Markdown format
 
 # Build your first connector [​](<#build-your-first-connector>)
 

@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/guides/building-triggers/securing-webhooks.html
-> **Fetched**: 2026-12-21T02:10:38.343600
+> **Fetched**: 2026-12-22T02:09:55.473454
 
 ---
 
@@ -21,8 +21,6 @@
 [How-to guides](</en/developing-connectors/sdk/guides>)
 
 [Building triggers](</en/developing-connectors/sdk/guides/building-triggers>)
-
-Are you an LLM? You can read better optimized documentation at /en/developing-connectors/sdk/guides/building-triggers/securing-webhooks.md for this page in Markdown format
 
 # How-to guides - Securing Webhook events [​](<#how-to-guides-securing-webhook-events>)
 

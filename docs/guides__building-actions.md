@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/guides/building-actions.html
-> **Fetched**: 2026-12-21T02:10:18.708418
+> **Fetched**: 2026-12-22T02:09:37.038369
 
 ---
 
@@ -19,8 +19,6 @@
 [Connector SDK](</en/developing-connectors/sdk>)
 
 [How-to guides](</en/developing-connectors/sdk/guides>)
-
-Are you an LLM? You can read better optimized documentation at /en/developing-connectors/sdk/guides/building-actions.md for this page in Markdown format
 
 # Building actions [​](<#building-actions>)
 

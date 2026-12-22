@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/sdk-reference/schema.html
-> **Fetched**: 2026-12-21T02:11:18.417782
+> **Fetched**: 2026-12-22T02:10:29.254717
 
 ---
 
@@ -19,8 +19,6 @@
 [Connector SDK](</en/developing-connectors/sdk>)
 
 [SDK reference](</en/developing-connectors/sdk/sdk-reference>)
-
-Are you an LLM? You can read better optimized documentation at /en/developing-connectors/sdk/sdk-reference/schema.md for this page in Markdown format
 
 # SDK Reference - Workato Schema [​](<#sdk-reference-workato-schema>)
 

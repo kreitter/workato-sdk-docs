@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/cli/guides/cli/upload-streaming-actions.html
-> **Fetched**: 2026-12-21T02:09:33.689999
+> **Fetched**: 2026-12-22T02:08:59.240597
 
 ---
 
@@ -21,8 +21,6 @@
 [CLI](</en/developing-connectors/sdk/cli>)
 
 Guides
-
-Are you an LLM? You can read better optimized documentation at /en/developing-connectors/sdk/cli/guides/cli/upload-streaming-actions.md for this page in Markdown format
 
 # How-to guides - Running upload streaming actions/triggers on CLI [​](<#how-to-guides-running-upload-streaming-actions-triggers-on-cli>)
 

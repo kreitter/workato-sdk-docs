@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/guides/building-actions/streaming.html
-> **Fetched**: 2026-12-21T02:10:26.870091
+> **Fetched**: 2026-12-22T02:09:43.892746
 
 ---
 
@@ -19,8 +19,6 @@
 [Connector SDK](</en/developing-connectors/sdk>)
 
 [How-to guides](</en/developing-connectors/sdk/guides>)
-
-Are you an LLM? You can read better optimized documentation at /en/developing-connectors/sdk/guides/building-actions/streaming.md for this page in Markdown format
 
 # How-to guides - File Streaming [​](<#how-to-guides-file-streaming>)
 

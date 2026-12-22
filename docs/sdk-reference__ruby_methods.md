@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/sdk-reference/ruby_methods.html
-> **Fetched**: 2026-12-21T02:11:16.008222
+> **Fetched**: 2026-12-22T02:10:28.029304
 
 ---
 
@@ -19,8 +19,6 @@
 [Connector SDK](</en/developing-connectors/sdk>)
 
 [SDK reference](</en/developing-connectors/sdk/sdk-reference>)
-
-Are you an LLM? You can read better optimized documentation at /en/developing-connectors/sdk/sdk-reference/ruby_methods.md for this page in Markdown format
 
 # Available Ruby methods [​](<#available-ruby-methods>)
 

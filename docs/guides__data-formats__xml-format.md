@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/guides/data-formats/xml-format.html
-> **Fetched**: 2026-12-21T02:10:47.716660
+> **Fetched**: 2026-12-22T02:10:03.738936
 
 ---
 
@@ -21,8 +21,6 @@
 [How-to guides](</en/developing-connectors/sdk/guides>)
 
 [Handling data formats](</en/developing-connectors/sdk/guides/data-formats>)
-
-Are you an LLM? You can read better optimized documentation at /en/developing-connectors/sdk/guides/data-formats/xml-format.md for this page in Markdown format
 
 # How-to guides - XML data format [​](<#how-to-guides-xml-data-format>)
 

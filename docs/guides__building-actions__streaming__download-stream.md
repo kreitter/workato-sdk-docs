@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/guides/building-actions/streaming/download-stream.html
-> **Fetched**: 2026-12-21T02:10:27.963746
+> **Fetched**: 2026-12-22T02:09:45.019562
 
 ---
 
@@ -21,8 +21,6 @@
 [How-to guides](</en/developing-connectors/sdk/guides>)
 
 [File streaming operations](</en/developing-connectors/sdk/guides/building-actions/streaming>)
-
-Are you an LLM? You can read better optimized documentation at /en/developing-connectors/sdk/guides/building-actions/streaming/download-stream.md for this page in Markdown format
 
 # How-to guides - Download file via file streaming (Range headers) [​](<#how-to-guides-download-file-via-file-streaming-range-headers>)
 

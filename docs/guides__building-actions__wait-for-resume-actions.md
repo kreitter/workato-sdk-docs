@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/guides/building-actions/wait-for-resume-actions.html
-> **Fetched**: 2026-12-21T02:10:32.658805
+> **Fetched**: 2026-12-22T02:09:49.656471
 
 ---
 
@@ -21,8 +21,6 @@
 [How-to guides](</en/developing-connectors/sdk/guides>)
 
 [Building actions ](</en/developing-connectors/sdk/guides/building-actions>)
-
-Are you an LLM? You can read better optimized documentation at /en/developing-connectors/sdk/guides/building-actions/wait-for-resume-actions.md for this page in Markdown format
 
 # Wait for resume actions [​](<#wait-for-resume-actions>)
 

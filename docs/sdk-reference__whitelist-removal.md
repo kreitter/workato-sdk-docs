@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/sdk-reference/whitelist-removal.html
-> **Fetched**: 2026-12-21T02:11:23.301307
+> **Fetched**: 2026-12-22T02:10:33.997730
 
 ---
 
@@ -19,8 +19,6 @@
 [Connector SDK](</en/developing-connectors/sdk>)
 
 [SDK reference](</en/developing-connectors/sdk/sdk-reference>)
-
-Are you an LLM? You can read better optimized documentation at /en/developing-connectors/sdk/sdk-reference/whitelist-removal.md for this page in Markdown format
 
 # Removal of Ruby whitelist for SDK [​](<#removal-of-ruby-whitelist-for-sdk>)
 

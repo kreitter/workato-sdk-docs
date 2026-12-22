@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/cli/guides/getting-started.html
-> **Fetched**: 2026-12-21T02:09:34.829622
+> **Fetched**: 2026-12-22T02:09:00.432061
 
 ---
 
@@ -19,8 +19,6 @@
 [Connector SDK](</en/developing-connectors/sdk>)
 
 [CLI](</en/developing-connectors/sdk/cli>)
-
-Are you an LLM? You can read better optimized documentation at /en/developing-connectors/sdk/cli/guides/getting-started.md for this page in Markdown format
 
 # Getting Started with the SDK Gem [​](<#getting-started-with-the-sdk-gem>)
 

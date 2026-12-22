@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/guides/building-triggers/static-webhook.html
-> **Fetched**: 2026-12-21T02:10:40.476096
+> **Fetched**: 2026-12-22T02:09:56.724757
 
 ---
 
@@ -21,8 +21,6 @@
 [How-to guides](</en/developing-connectors/sdk/guides>)
 
 [Building triggers](</en/developing-connectors/sdk/guides/building-triggers>)
-
-Are you an LLM? You can read better optimized documentation at /en/developing-connectors/sdk/guides/building-triggers/static-webhook.md for this page in Markdown format
 
 # How-to guides - Static Webhook Trigger [​](<#how-to-guides-static-webhook-trigger>)
 

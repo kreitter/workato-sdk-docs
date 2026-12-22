@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/guides/config_fields.html
-> **Fetched**: 2026-12-21T02:10:41.804336
+> **Fetched**: 2026-12-22T02:09:57.885944
 
 ---
 
@@ -19,8 +19,6 @@
 [Connector SDK](</en/developing-connectors/sdk>)
 
 [How-to guides](</en/developing-connectors/sdk/guides>)
-
-Are you an LLM? You can read better optimized documentation at /en/developing-connectors/sdk/guides/config_fields.md for this page in Markdown format
 
 # How-to guides - Using Config fields [​](<#how-to-guides-using-config-fields>)
 

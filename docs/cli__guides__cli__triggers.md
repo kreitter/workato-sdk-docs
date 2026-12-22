@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/cli/guides/cli/triggers.html
-> **Fetched**: 2026-12-21T02:09:32.587355
+> **Fetched**: 2026-12-22T02:08:58.040572
 
 ---
 
@@ -21,8 +21,6 @@
 [CLI](</en/developing-connectors/sdk/cli>)
 
 Guides
-
-Are you an LLM? You can read better optimized documentation at /en/developing-connectors/sdk/cli/guides/cli/triggers.md for this page in Markdown format
 
 # How-to guides - Running Triggers on CLI [​](<#how-to-guides-running-triggers-on-cli>)
 

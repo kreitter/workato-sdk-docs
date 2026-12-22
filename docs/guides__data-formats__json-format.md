@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/guides/data-formats/json-format.html
-> **Fetched**: 2026-12-21T02:10:45.314233
+> **Fetched**: 2026-12-22T02:10:01.359326
 
 ---
 
@@ -21,8 +21,6 @@
 [How-to guides](</en/developing-connectors/sdk/guides>)
 
 [Handling data formats](</en/developing-connectors/sdk/guides/data-formats>)
-
-Are you an LLM? You can read better optimized documentation at /en/developing-connectors/sdk/guides/data-formats/json-format.md for this page in Markdown format
 
 # How-to guides - JSON data format [​](<#how-to-guides-json-data-format>)
 

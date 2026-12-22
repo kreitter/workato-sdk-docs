@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/guides/building-triggers/dynamic-webhook.html
-> **Fetched**: 2026-12-21T02:10:34.836489
+> **Fetched**: 2026-12-22T02:09:51.942830
 
 ---
 
@@ -21,8 +21,6 @@
 [How-to guides](</en/developing-connectors/sdk/guides>)
 
 [Building triggers](</en/developing-connectors/sdk/guides/building-triggers>)
-
-Are you an LLM? You can read better optimized documentation at /en/developing-connectors/sdk/guides/building-triggers/dynamic-webhook.md for this page in Markdown format
 
 # How-to guides - Dynamic Webhook Trigger [​](<#how-to-guides-dynamic-webhook-trigger>)
 

@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/guides/building-triggers/poll.html
-> **Fetched**: 2026-12-21T02:10:37.112363
+> **Fetched**: 2026-12-22T02:09:54.325062
 
 ---
 
@@ -21,8 +21,6 @@
 [How-to guides](</en/developing-connectors/sdk/guides>)
 
 [Building triggers](</en/developing-connectors/sdk/guides/building-triggers>)
-
-Are you an LLM? You can read better optimized documentation at /en/developing-connectors/sdk/guides/building-triggers/poll.md for this page in Markdown format
 
 # How-to guides - Polling Trigger [​](<#how-to-guides-polling-trigger>)
 

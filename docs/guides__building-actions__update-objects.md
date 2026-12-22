@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/guides/building-actions/update-objects.html
-> **Fetched**: 2026-12-21T02:10:31.316739
+> **Fetched**: 2026-12-22T02:09:48.458468
 
 ---
 
@@ -21,8 +21,6 @@
 [How-to guides](</en/developing-connectors/sdk/guides>)
 
 [Building actions ](</en/developing-connectors/sdk/guides/building-actions>)
-
-Are you an LLM? You can read better optimized documentation at /en/developing-connectors/sdk/guides/building-actions/update-objects.md for this page in Markdown format
 
 # How-to guides - Updating objects [​](<#how-to-guides-updating-objects>)
 

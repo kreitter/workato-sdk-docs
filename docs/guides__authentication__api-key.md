@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/guides/authentication/api-key.html
-> **Fetched**: 2026-12-21T02:10:01.704683
+> **Fetched**: 2026-12-22T02:09:23.135960
 
 ---
 
@@ -21,8 +21,6 @@
 [How-to guides](</en/developing-connectors/sdk/guides>)
 
 [API authorization](</en/developing-connectors/sdk/guides/authentication>)
-
-Are you an LLM? You can read better optimized documentation at /en/developing-connectors/sdk/guides/authentication/api-key.md for this page in Markdown format
 
 # How-to Guide - API Key Authentication [​](<#how-to-guide-api-key-authentication>)
 

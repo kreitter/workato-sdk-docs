@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/guides/authentication/oauth/auth-code-pkce.html
-> **Fetched**: 2026-12-21T02:10:10.897893
+> **Fetched**: 2026-12-22T02:09:30.113812
 
 ---
 
@@ -21,8 +21,6 @@
 [How-to guides](</en/developing-connectors/sdk/guides>)
 
 [API authorization](</en/developing-connectors/sdk/guides/authentication>)
-
-Are you an LLM? You can read better optimized documentation at /en/developing-connectors/sdk/guides/authentication/oauth/auth-code-pkce.md for this page in Markdown format
 
 # How-to Guide - OAuth 2.0 Authorization Code Variant with Proof Key for Code Exchange (PKCE) [​](<#how-to-guide-oauth-2-0-authorization-code-variant-with-proof-key-for-code-exchange-pkce>)
 

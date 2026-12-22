@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/guides/best-practices.html
-> **Fetched**: 2026-12-21T02:10:17.539383
+> **Fetched**: 2026-12-22T02:09:35.925310
 
 ---
 
@@ -21,8 +21,6 @@
 [How-to guides](</en/developing-connectors/sdk/guides>)
 
 Tips
-
-Are you an LLM? You can read better optimized documentation at /en/developing-connectors/sdk/guides/best-practices.md for this page in Markdown format
 
 # SDK Development Best Practices [​](<#sdk-development-best-practices>)
 
