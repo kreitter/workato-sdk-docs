@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/cli/reference/rspec-commands.html
-> **Fetched**: 2026-12-22T02:09:12.404712
+> **Fetched**: 2026-12-23T02:09:10.221835
 
 ---
 

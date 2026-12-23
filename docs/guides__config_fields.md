@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/guides/config_fields.html
-> **Fetched**: 2026-12-22T02:09:57.885944
+> **Fetched**: 2026-12-23T02:09:52.399221
 
 ---
 
