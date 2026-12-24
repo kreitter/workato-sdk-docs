@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/cli/reference/cli-commands.html
-> **Fetched**: 2026-12-23T02:09:08.017018
+> **Fetched**: 2026-12-24T02:09:15.797135
 
 ---
 
@@ -433,9 +433,9 @@ Emulates the OAuth2 Authorization Code Grant Flow on Workato. Applicable connect
 
 ## workato push [​](<#workato-push>)
 
-VIRTUAL PRIVATE WORKATO (VPW) CUSTOMERS
+PRIVATE DEPLOYMENTS
 
-This feature requires configuration steps that are specific to your Virtual Private Workato (VPW) instance. If you are a VPW customer, refer to your VPW private documentation for the configuration details for your instances.
+This feature requires configuration steps that are specific to your Virtual Private Workato (VPW) or Private Workato instance. Refer to your private documentation for the configuration details for your instances if you're a VPW or Private Workato customer.
 
 Creates a new connector project in your chosen Workato folder.
 

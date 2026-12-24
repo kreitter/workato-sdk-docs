@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/guides/authentication/oauth/auth-code.html
-> **Fetched**: 2026-12-23T02:09:27.555298
+> **Fetched**: 2026-12-24T02:09:35.014945
 
 ---
 
@@ -257,9 +257,9 @@ json
 
 The authentication stores the values associated with `access_token` and `refresh_token`.
 
-VIRTUAL PRIVATE WORKATO (VPW) CUSTOMERS
+PRIVATE DEPLOYMENTS
 
-This feature requires configuration steps that are specific to your Virtual Private Workato (VPW) instance. If you are a VPW customer, refer to your VPW private documentation for the configuration details for your instances.
+This feature requires configuration steps that are specific to your Virtual Private Workato (VPW) or Private Workato instance. Refer to your private documentation for the configuration details for your instances if you're a VPW or Private Workato customer.
 
 ## Step 4 - Applying the access token to subsequent HTTP requests [​](<#step-4-applying-the-access-token-to-subsequent-http-requests>)
 
