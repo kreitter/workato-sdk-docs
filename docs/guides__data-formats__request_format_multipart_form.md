@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/guides/data-formats/request_format_multipart_form.html
-> **Fetched**: 2026-12-24T02:10:03.692403
+> **Fetched**: 2026-12-25T02:10:06.284494
 
 ---
 

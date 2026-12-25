@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/guides/authentication/api-key.html
-> **Fetched**: 2026-12-24T02:09:27.523952
+> **Fetched**: 2026-12-25T02:09:27.764901
 
 ---
 
