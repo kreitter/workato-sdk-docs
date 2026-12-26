@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/quickstart/sharing.html
-> **Fetched**: 2026-12-25T02:10:18.526253
+> **Fetched**: 2026-12-26T02:09:47.925246
 
 ---
 

@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/guides/building-actions/get-objects.html
-> **Fetched**: 2026-12-25T02:09:44.739485
+> **Fetched**: 2026-12-26T02:09:14.721677
 
 ---
 
