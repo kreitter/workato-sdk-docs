@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/guides/building-actions/update-objects.html
-> **Fetched**: 2026-12-26T02:09:22.510290
+> **Fetched**: 2026-12-27T02:09:50.202107
 
 ---
 

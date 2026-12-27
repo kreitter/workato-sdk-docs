@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/guides/building-actions/wait-for-resume-actions.html
-> **Fetched**: 2026-12-26T02:09:23.585099
+> **Fetched**: 2026-12-27T02:09:51.333435
 
 ---
 
