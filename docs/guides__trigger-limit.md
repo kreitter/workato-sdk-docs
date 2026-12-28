@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/guides/trigger-limit.html
-> **Fetched**: 2026-12-27T02:10:08.785078
+> **Fetched**: 2026-12-28T02:10:59.606809
 
 ---
 

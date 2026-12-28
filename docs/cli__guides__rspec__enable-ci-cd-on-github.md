@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/cli/guides/rspec/enable-ci-cd-on-github.html
-> **Fetched**: 2026-12-27T02:09:06.754936
+> **Fetched**: 2026-12-28T02:09:57.227773
 
 ---
 
