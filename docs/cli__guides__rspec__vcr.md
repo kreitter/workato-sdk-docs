@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/cli/guides/rspec/vcr.html
-> **Fetched**: 2026-12-28T02:09:59.426874
+> **Fetched**: 2026-12-29T02:15:43.071926
 
 ---
 
