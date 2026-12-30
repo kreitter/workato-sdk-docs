@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/sdk-reference/custom-action.html
-> **Fetched**: 2026-12-29T02:16:55.889233
+> **Fetched**: 2026-12-30T02:10:14.070812
 
 ---
 
