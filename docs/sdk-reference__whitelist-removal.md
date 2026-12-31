@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/sdk-reference/whitelist-removal.html
-> **Fetched**: 2026-12-30T02:10:25.155897
+> **Fetched**: 2026-12-31T02:10:40.884929
 
 ---
 

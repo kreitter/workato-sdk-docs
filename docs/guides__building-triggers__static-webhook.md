@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/guides/building-triggers/static-webhook.html
-> **Fetched**: 2026-12-30T02:09:50.124537
+> **Fetched**: 2026-12-31T02:10:03.937705
 
 ---
 

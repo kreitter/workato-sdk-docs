@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/guides/data-formats/xml-format.html
-> **Fetched**: 2026-12-30T02:09:56.735265
+> **Fetched**: 2026-12-31T02:10:10.986205
 
 ---
 
