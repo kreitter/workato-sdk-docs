@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/guides/authentication/oauth/ropc.html
-> **Fetched**: 2026-12-31T02:09:40.194458
+> **Fetched**: 2027-01-01T02:09:32.266702
 
 ---
 

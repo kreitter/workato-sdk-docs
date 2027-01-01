@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/guides/building-actions/streaming/download-stream.html
-> **Fetched**: 2026-12-31T02:09:51.956431
+> **Fetched**: 2027-01-01T02:09:43.018939
 
 ---
 
