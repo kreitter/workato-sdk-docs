@@ -1,7 +1,7 @@
 # Workato SDK Documentation
 
 > **Source**: https://docs.workato.com/en/developing-connectors/sdk/guides/advanced-connector-guide/connector-planning.html
-> **Fetched**: 2027-01-01T02:09:19.151867
+> **Fetched**: 2027-01-02T02:08:49.149307
 
 ---
 
